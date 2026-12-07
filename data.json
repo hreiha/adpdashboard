@@ -1,20 +1,20 @@
 {
-  "generatedUtc": "2026-12-06T01:27:57.525Z",
+  "generatedUtc": "2026-12-07T01:43:52.128Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
-    "headcount": 301,
+    "headcount": 305,
     "headcountPrior": 303,
-    "female": 79,
-    "male": 222,
+    "female": 80,
+    "male": 225,
     "genderNotRecorded": 0,
     "femalePct": "26.2",
     "femalePctPrior": "26.4",
     "leaversMonth": 8,
-    "leaversMonthPrior": 13,
+    "leaversMonthPrior": 12,
     "leaversVoluntaryMonth": 8,
-    "leaversVoluntaryMonthPrior": 13,
-    "hiresMonth": 5,
+    "leaversVoluntaryMonthPrior": 12,
+    "hiresMonth": 9,
     "hiresMonthPrior": 7,
     "churnTotal": "36.8",
     "churnTotalPrior": "38.3",
@@ -34,7 +34,7 @@
     "gpgMeanPrior": "0.0",
     "gpgMedian": "0.0",
     "gpgMedianPrior": "0.0",
-    "avgHeadcountLtm": "320.8"
+    "avgHeadcountLtm": "321.1"
   },
   "turnoverPeriods": [
     {
@@ -4776,23 +4776,23 @@
     {
       "location": "Sydney",
       "costCentre": "Sydney",
-      "headcount": 59,
+      "headcount": 61,
       "headcountPrior": 59,
-      "female": 11,
+      "female": 12,
       "femalePrior": 11,
-      "male": 48,
+      "male": 49,
       "genderNotRecorded": 0,
-      "femalePct": "18.6",
+      "femalePct": "19.7",
       "femalePctPrior": "18.6",
-      "hiresMonth": 2,
+      "hiresMonth": 4,
       "hiresMonthPrior": 1,
       "leaversMonth": 1,
       "leaversMonthPrior": 3,
       "leaversVoluntaryMonth": 1,
       "leaversVoluntaryMonthPrior": 3,
-      "avgHeadcountLtm": "65.8",
-      "churnTotal": "50.2",
-      "churnVoluntary": "41.1",
+      "avgHeadcountLtm": "65.9",
+      "churnTotal": "50.1",
+      "churnVoluntary": "41.0",
       "turnoverPeriods": [
         {
           "key": "ltm",
@@ -4944,7 +4944,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 59
+          "headcount": 61
         }
       ],
       "months": [
@@ -5181,8 +5181,8 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 59,
-          "hires": 0,
+          "headcountEnd": 61,
+          "hires": 2,
           "leavers": 0,
           "leaversVoluntary": 0,
           "hireNames": [],
@@ -5539,9 +5539,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "13.5",
       "churnTotal": "22.2",
       "churnVoluntary": "14.8",
@@ -8536,21 +8536,21 @@
     {
       "location": "Brisbane",
       "costCentre": "Brisbane",
-      "headcount": 35,
+      "headcount": 36,
       "headcountPrior": 34,
       "female": 11,
       "femalePrior": 11,
-      "male": 24,
+      "male": 25,
       "genderNotRecorded": 0,
-      "femalePct": "31.4",
+      "femalePct": "30.6",
       "femalePctPrior": "32.4",
-      "hiresMonth": 3,
+      "hiresMonth": 4,
       "hiresMonthPrior": 1,
       "leaversMonth": 1,
       "leaversMonthPrior": 1,
       "leaversVoluntaryMonth": 1,
       "leaversVoluntaryMonthPrior": 1,
-      "avgHeadcountLtm": "32.1",
+      "avgHeadcountLtm": "32.2",
       "churnTotal": "24.9",
       "churnVoluntary": "18.7",
       "turnoverPeriods": [
@@ -8704,7 +8704,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 35
+          "headcount": 36
         }
       ],
       "months": [
@@ -8941,8 +8941,8 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 35,
-          "hires": 1,
+          "headcountEnd": 36,
+          "hires": 2,
           "leavers": 0,
           "leaversVoluntary": 0,
           "hireNames": [],
@@ -12296,23 +12296,23 @@
     {
       "location": "London",
       "costCentre": "London",
-      "headcount": 14,
+      "headcount": 15,
       "headcountPrior": 14,
       "female": 4,
       "femalePrior": 4,
-      "male": 10,
+      "male": 11,
       "genderNotRecorded": 0,
-      "femalePct": "28.6",
+      "femalePct": "26.7",
       "femalePctPrior": "28.6",
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
       "leaversMonthPrior": 1,
       "leaversVoluntaryMonth": 0,
       "leaversVoluntaryMonthPrior": 1,
-      "avgHeadcountLtm": "13.9",
-      "churnTotal": "21.6",
-      "churnVoluntary": "14.4",
+      "avgHeadcountLtm": "14.0",
+      "churnTotal": "21.4",
+      "churnVoluntary": "14.3",
       "turnoverPeriods": [
         {
           "key": "ltm",
@@ -12464,7 +12464,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 14
+          "headcount": 15
         }
       ],
       "months": [
@@ -12701,8 +12701,8 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 14,
-          "hires": 0,
+          "headcountEnd": 15,
+          "hires": 1,
           "leavers": 0,
           "leaversVoluntary": 0,
           "hireNames": [],
@@ -16898,24 +16898,24 @@
     {
       "code": "AU",
       "name": "ADP Australia",
-      "headcount": 287,
+      "headcount": 290,
       "headcountPrior": 289,
-      "female": 75,
-      "femalePct": "26.1",
+      "female": 76,
+      "femalePct": "26.2",
       "leaversMonth": 8,
-      "hiresMonth": 5,
+      "hiresMonth": 8,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     },
     {
       "code": "UK",
       "name": "ADP London",
-      "headcount": 14,
+      "headcount": 15,
       "headcountPrior": 14,
       "female": 4,
-      "femalePct": "28.6",
+      "femalePct": "26.7",
       "leaversMonth": 0,
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     }
@@ -16966,16 +16966,16 @@
     },
     {
       "code": "Sydney",
-      "headcount": 59,
-      "female": 11,
-      "femalePct": "18.6",
+      "headcount": 61,
+      "female": 12,
+      "femalePct": "19.7",
       "leaversLtm": 33,
       "leaversVoluntary": 27,
       "leaversRegrettable": 0,
-      "churnTotal": "50.2",
-      "churnVoluntary": "41.1",
+      "churnTotal": "50.1",
+      "churnVoluntary": "41.0",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "65.8",
+      "avgHeadcountLtm": "65.9",
       "openRoles": 5
     },
     {
@@ -16994,16 +16994,16 @@
     },
     {
       "code": "Brisbane",
-      "headcount": 37,
+      "headcount": 38,
       "female": 12,
-      "femalePct": "32.4",
+      "femalePct": "31.6",
       "leaversLtm": 9,
       "leaversVoluntary": 7,
       "leaversRegrettable": 0,
       "churnTotal": "26.0",
       "churnVoluntary": "20.2",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "34.6",
+      "avgHeadcountLtm": "34.7",
       "openRoles": 4
     },
     {
@@ -17050,16 +17050,16 @@
     },
     {
       "code": "London",
-      "headcount": 14,
+      "headcount": 15,
       "female": 4,
-      "femalePct": "28.6",
+      "femalePct": "26.7",
       "leaversLtm": 3,
       "leaversVoluntary": 2,
       "leaversRegrettable": 0,
-      "churnTotal": "21.6",
-      "churnVoluntary": "14.4",
+      "churnTotal": "21.4",
+      "churnVoluntary": "14.3",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "13.9",
+      "avgHeadcountLtm": "14.0",
       "openRoles": 1
     },
     {
@@ -17091,20 +17091,20 @@
     },
     {
       "name": "Sydney",
-      "headcount": 80,
-      "female": 18,
-      "femalePct": "22.5",
+      "headcount": 82,
+      "female": 19,
+      "femalePct": "23.2",
       "leaversLtm": 42,
       "leaversVoluntary": 34,
-      "churnTotal": "46.4",
-      "churnVoluntary": "37.6",
-      "avgHeadcountLtm": "90.5"
+      "churnTotal": "46.3",
+      "churnVoluntary": "37.5",
+      "avgHeadcountLtm": "90.7"
     },
     {
       "name": "Brisbane",
-      "headcount": 52,
+      "headcount": 53,
       "female": 18,
-      "femalePct": "34.6",
+      "femalePct": "34.0",
       "leaversLtm": 16,
       "leaversVoluntary": 11,
       "churnTotal": "31.8",
@@ -17124,14 +17124,14 @@
     },
     {
       "name": "London",
-      "headcount": 14,
+      "headcount": 15,
       "female": 4,
-      "femalePct": "28.6",
+      "femalePct": "26.7",
       "leaversLtm": 3,
       "leaversVoluntary": 2,
-      "churnTotal": "21.6",
-      "churnVoluntary": "14.4",
-      "avgHeadcountLtm": "13.9"
+      "churnTotal": "21.4",
+      "churnVoluntary": "14.3",
+      "avgHeadcountLtm": "14.0"
     },
     {
       "name": "Gold Coast",
@@ -17192,7 +17192,7 @@
     },
     {
       "month": "Dec",
-      "headcount": 301
+      "headcount": 305
     }
   ],
   "dataQuality": {
@@ -17202,8 +17202,8 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 18,
-    "excludedNoSalary": 301,
+    "notYetStarted": 14,
+    "excludedNoSalary": 305,
     "casualsConverted": 68,
     "partTimeConverted": 46
   }
