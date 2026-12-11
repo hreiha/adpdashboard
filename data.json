@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-10T08:43:07.409Z",
+  "generatedUtc": "2026-12-11T09:58:34.091Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -15,7 +15,7 @@
     "leaversVoluntaryMonth": 10,
     "leaversVoluntaryMonthPrior": 11,
     "hiresMonth": 8,
-    "hiresMonthPrior": 8,
+    "hiresMonthPrior": 6,
     "churnTotal": "37.4",
     "churnTotalPrior": "38.3",
     "churnVoluntary": "28.4",
@@ -273,7 +273,7 @@
       "femalePct": "17.9",
       "femalePctPrior": "17.5",
       "hiresMonth": 0,
-      "hiresMonthPrior": 2,
+      "hiresMonthPrior": 1,
       "leaversMonth": 4,
       "leaversMonthPrior": 4,
       "leaversVoluntaryMonth": 4,
@@ -8545,7 +8545,7 @@
       "femalePct": "28.6",
       "femalePctPrior": "32.4",
       "hiresMonth": 3,
-      "hiresMonthPrior": 2,
+      "hiresMonthPrior": 1,
       "leaversMonth": 2,
       "leaversMonthPrior": 1,
       "leaversVoluntaryMonth": 2,
@@ -16889,7 +16889,7 @@
     }
   ],
   "historyQuality": {
-    "recordsWithStartDate": 1100,
+    "recordsWithStartDate": 1102,
     "leaversWithoutStartDate": 18,
     "firstLeaverMonth": "2012-08",
     "impossibleTerminationDates": 0
@@ -17202,9 +17202,9 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 15,
+    "notYetStarted": 17,
     "excludedNoSalary": 303,
     "casualsConverted": 68,
-    "partTimeConverted": 46
+    "partTimeConverted": 47
   }
 }
