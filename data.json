@@ -1,24 +1,24 @@
 {
-  "generatedUtc": "2026-12-13T08:22:37.941Z",
+  "generatedUtc": "2026-12-14T08:53:44.634Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
-    "headcount": 303,
+    "headcount": 304,
     "headcountPrior": 303,
-    "female": 79,
+    "female": 80,
     "male": 224,
     "genderNotRecorded": 0,
-    "femalePct": "26.1",
+    "femalePct": "26.3",
     "femalePctPrior": "26.4",
     "leaversMonth": 8,
-    "leaversMonthPrior": 13,
+    "leaversMonthPrior": 10,
     "leaversVoluntaryMonth": 8,
-    "leaversVoluntaryMonthPrior": 13,
-    "hiresMonth": 8,
+    "leaversVoluntaryMonthPrior": 10,
+    "hiresMonth": 9,
     "hiresMonthPrior": 6,
     "churnTotal": "37.4",
     "churnTotalPrior": "38.3",
-    "churnVoluntary": "28.4",
+    "churnVoluntary": "28.3",
     "churnVoluntaryPrior": "28.7",
     "ytdTotal": "19.7",
     "ytdVoluntary": "15.5",
@@ -34,7 +34,7 @@
     "gpgMeanPrior": "0.0",
     "gpgMedian": "0.0",
     "gpgMedianPrior": "0.0",
-    "avgHeadcountLtm": "320.9"
+    "avgHeadcountLtm": "321.0"
   },
   "turnoverPeriods": [
     {
@@ -264,22 +264,22 @@
     {
       "location": "Melbourne",
       "costCentre": "Melbourne",
-      "headcount": 78,
+      "headcount": 79,
       "headcountPrior": 80,
-      "female": 14,
+      "female": 15,
       "femalePrior": 14,
       "male": 64,
       "genderNotRecorded": 0,
-      "femalePct": "17.9",
+      "femalePct": "19.0",
       "femalePctPrior": "17.5",
-      "hiresMonth": 0,
+      "hiresMonth": 1,
       "hiresMonthPrior": 1,
       "leaversMonth": 3,
-      "leaversMonthPrior": 5,
+      "leaversMonthPrior": 4,
       "leaversVoluntaryMonth": 3,
-      "leaversVoluntaryMonthPrior": 5,
-      "avgHeadcountLtm": "87.6",
-      "churnTotal": "48.0",
+      "leaversVoluntaryMonthPrior": 4,
+      "avgHeadcountLtm": "87.7",
+      "churnTotal": "47.9",
       "churnVoluntary": "35.4",
       "turnoverPeriods": [
         {
@@ -432,7 +432,7 @@
         },
         {
           "month": "Dec",
-          "headcount": 78
+          "headcount": 79
         }
       ],
       "months": [
@@ -669,8 +669,8 @@
         {
           "key": "2026-12",
           "label": "Dec 2026",
-          "headcountEnd": 78,
-          "hires": 0,
+          "headcountEnd": 79,
+          "hires": 1,
           "leavers": 2,
           "leaversVoluntary": 2,
           "hireNames": [],
@@ -1779,9 +1779,9 @@
       "hiresMonth": 0,
       "hiresMonthPrior": 0,
       "leaversMonth": 0,
-      "leaversMonthPrior": 1,
+      "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
-      "leaversVoluntaryMonthPrior": 1,
+      "leaversVoluntaryMonthPrior": 0,
       "avgHeadcountLtm": "21.8",
       "churnTotal": "32.1",
       "churnVoluntary": "22.9",
@@ -8547,9 +8547,9 @@
       "hiresMonth": 3,
       "hiresMonthPrior": 1,
       "leaversMonth": 1,
-      "leaversMonthPrior": 2,
+      "leaversMonthPrior": 1,
       "leaversVoluntaryMonth": 1,
-      "leaversVoluntaryMonthPrior": 2,
+      "leaversVoluntaryMonthPrior": 1,
       "avgHeadcountLtm": "32.1",
       "churnTotal": "28.1",
       "churnVoluntary": "21.8",
@@ -16898,12 +16898,12 @@
     {
       "code": "AU",
       "name": "ADP Australia",
-      "headcount": 289,
+      "headcount": 290,
       "headcountPrior": 289,
-      "female": 75,
-      "femalePct": "26.0",
+      "female": 76,
+      "femalePct": "26.2",
       "leaversMonth": 7,
-      "hiresMonth": 7,
+      "hiresMonth": 8,
       "gpgMean": "0.0",
       "gpgMedian": "0.0"
     },
@@ -16952,16 +16952,16 @@
   "costCentres": [
     {
       "code": "Melbourne",
-      "headcount": 80,
-      "female": 14,
-      "femalePct": "17.5",
+      "headcount": 81,
+      "female": 15,
+      "femalePct": "18.5",
       "leaversLtm": 43,
       "leaversVoluntary": 32,
       "leaversRegrettable": 0,
-      "churnTotal": "48.0",
+      "churnTotal": "47.9",
       "churnVoluntary": "35.7",
       "churnRegrettable": "0.0",
-      "avgHeadcountLtm": "89.7",
+      "avgHeadcountLtm": "89.8",
       "openRoles": 7
     },
     {
@@ -17080,14 +17080,14 @@
   "locations": [
     {
       "name": "Melbourne",
-      "headcount": 134,
-      "female": 34,
-      "femalePct": "25.4",
+      "headcount": 135,
+      "female": 35,
+      "femalePct": "25.9",
       "leaversLtm": 52,
       "leaversVoluntary": 38,
       "churnTotal": "36.2",
-      "churnVoluntary": "26.5",
-      "avgHeadcountLtm": "143.7"
+      "churnVoluntary": "26.4",
+      "avgHeadcountLtm": "143.8"
     },
     {
       "name": "Sydney",
@@ -17192,7 +17192,7 @@
     },
     {
       "month": "Dec",
-      "headcount": 303
+      "headcount": 304
     }
   ],
   "dataQuality": {
@@ -17202,8 +17202,8 @@
     "excludedContractors": 0,
     "excludedIncomplete": 0,
     "excludedNoCostCentre": 350,
-    "notYetStarted": 17,
-    "excludedNoSalary": 303,
+    "notYetStarted": 16,
+    "excludedNoSalary": 304,
     "casualsConverted": 68,
     "partTimeConverted": 47
   }
