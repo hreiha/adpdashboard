@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-24T23:53:39.091Z",
+  "generatedUtc": "2026-12-25T23:41:06.683Z",
   "periodLabel": "Dec 2026",
   "priorLabel": "Nov 2026",
   "people": {
@@ -15,7 +15,7 @@
     "leaversVoluntaryMonth": 8,
     "leaversVoluntaryMonthPrior": 4,
     "hiresMonth": 9,
-    "hiresMonthPrior": 6,
+    "hiresMonthPrior": 5,
     "churnTotal": "37.7",
     "churnTotalPrior": "38.3",
     "churnVoluntary": "28.7",
@@ -7793,7 +7793,7 @@
       "femalePct": "25.0",
       "femalePctPrior": "25.0",
       "hiresMonth": 0,
-      "hiresMonthPrior": 2,
+      "hiresMonthPrior": 1,
       "leaversMonth": 0,
       "leaversMonthPrior": 0,
       "leaversVoluntaryMonth": 0,
